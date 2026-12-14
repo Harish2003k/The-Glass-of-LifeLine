@@ -1,3 +1,4 @@
+import MasterAnalyticsReport from '../common/MasterAnalyticsReport';
 import EconomicShockwaveSimulator from "../common/EconomicShockwaveSimulator";
 import React, { useState, useEffect } from "react";
 import { SANDBOX_CITIES } from "../../data/sandboxCitiesData";
@@ -365,6 +366,8 @@ export default function Act5_PacketSandbox({ onRouteChange }) {
           </a>
         </footer>
       </div>
+          {/* Master Intelligence & Analytics Dashboard */}
+      <MasterAnalyticsReport />
     </section>
   );
 }

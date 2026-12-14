@@ -1,66 +1,61 @@
-import PersonalFootprintWidget from "../common/PersonalFootprintWidget";
-import React from "react";
-import ScrollCard from "../common/ScrollCard";
-import MetricBadge from "../common/MetricBadge";
-import BandwidthDotMatrix from "../common/BandwidthDotMatrix";
-import { OCEAN_ZONES } from "../../data/oceanZonesData";
+import React from 'react';
+import BandwidthDotMatrix from '../common/BandwidthDotMatrix';
+import HyperscalerChart from '../common/HyperscalerChart';
+import SatelliteParadoxCalculator from '../common/SatelliteParadoxCalculator';
+import MetricBadge from '../common/MetricBadge';
+import { Cloud, WifiOff, Globe2, ShieldCheck, DollarSign } from 'lucide-react';
 
 export default function Act1_TheCloudMyth() {
   return (
-    <section data-act="1" className="relative z-10 max-w-6xl mx-auto px-4 py-24">
-      {/* Act Header */}
-      <div className="max-w-2xl mx-auto text-center mb-12 glass-panel p-8 rounded-2xl">
-        <span className="font-mono text-xs uppercase tracking-widest text-laser-cyan">
-          Act I • The Bathymetric Descent
+    <section className="relative w-full max-w-6xl mx-auto px-4 md:px-8 py-24 z-10 font-sans">
+      
+      {/* Chapter Marker */}
+      <div className="flex items-center gap-3 mb-4">
+        <span className="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-mono text-xs uppercase tracking-widest">
+          Act I: Demystification
         </span>
-        <h2 className="font-display text-3xl md:text-5xl font-bold text-white mt-2">
-          Diving 26,000 Feet Below “The Cloud”
-        </h2>
-        <p className="text-slate-300 mt-3 text-sm md:text-base">
-          As you scroll down this page, you are descending through the real physical layers of the
-          ocean. Watch the depth gauge on the right as sunlight vanishes and pressure climbs to
-          850 atmospheres.
-        </p>
+        <div className="h-[1px] flex-1 bg-gradient-to-r from-cyan-500/30 to-transparent"></div>
       </div>
 
-      {/* Interactive 250-Dot Bandwidth Unit Visualization + Live Session Counter */}
+      <h2 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-6">
+        The Delusion of the Weightless "Cloud"
+      </h2>
+
+      <p className="text-slate-300 text-base md:text-lg leading-relaxed max-w-3xl mb-12">
+        Every tap, stream, zoom call, and financial trade feels wireless and ethereal. We are told our lives exist in "The Cloud." But the cloud is not in the sky. It is laid along the jagged basalt of the ocean floor, soaked in saltwater under crushing hydrostatic pressures.
+      </p>
+
+      {/* 250 Dot Unit Visualization Matrix */}
       <BandwidthDotMatrix />
 
-      {/* Step Cards for each Ocean Zone */}
-      {OCEAN_ZONES.map((zone, idx) => (
-        <ScrollCard
-          key={zone.id}
-          stepIndex={idx}
-          eyebrow={`${zone.name} • ${zone.displayDepth}`}
-          title={zone.headline}
-          align={idx % 2 === 0 ? "left" : "right"}
-          variant={idx === 1 ? "danger" : "default"}
-        >
-          <p>{zone.description}</p>
+      {/* Real-time Telemetry Callouts */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-16">
+        <MetricBadge 
+          icon={<Globe2 className="w-5 h-5 text-cyan-400" />}
+          label="Transoceanic Traffic"
+          value="99.6%"
+          detail="Only 0.4% travels through orbital satellites, limited by atmospheric attenuation and RF spectrum limits."
+        />
+        <MetricBadge 
+          icon={<DollarSign className="w-5 h-5 text-emerald-400" />}
+          label="Daily Financial Volume"
+          value="$10 Trillion+"
+          detail="Global interbank settlements via SWIFT, Fedwire, and FOREX depend entirely on subsea physical fiber pairs."
+        />
+        <MetricBadge 
+          icon={<WifiOff className="w-5 h-5 text-rose-400" />}
+          label="Vulnerability Status"
+          value="Physical & Fragile"
+          detail="Average outer diameter is just 17mm to 21mm in deep ocean — roughly the thickness of an ordinary garden hose."
+        />
+      </div>
 
-          <div className="grid grid-cols-2 gap-3 pt-2">
-            <MetricBadge
-              label="Global Internet Share"
-              value={zone.trafficShare}
-              subtext={idx === 0 ? "Satellites (Starlink/GEO)" : "Subsea Fiber Backbone"}
-              accent={idx === 0 ? "amber" : "cyan"}
-            />
-            <MetricBadge
-              label="Hydrostatic Pressure"
-              value={zone.pressureAtm}
-              unit="ATM"
-              subtext={`Temp: ${zone.temperature}`}
-              accent={zone.pressureAtm > 300 ? "crimson" : "cyan"}
-            />
-          </div>
+      {/* Hyperscaler Privatization Chart */}
+      <HyperscalerChart />
 
-          <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-400">
-            <span>Reference Marker:</span>
-            <span className="text-slate-200">{zone.milestoneObject}</span>
-          </div>
-        </ScrollCard>
-      ))}
-      <PersonalFootprintWidget />
+      {/* The Satellite Delusion Interactive Simulator */}
+      <SatelliteParadoxCalculator />
+
     </section>
   );
 }

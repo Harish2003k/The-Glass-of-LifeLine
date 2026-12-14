@@ -1,3 +1,4 @@
+import GeopoliticalRiskMatrix from '../common/GeopoliticalRiskMatrix';
 import GlobalResilienceBenchmark from "../common/GlobalResilienceBenchmark";
 import React from "react";
 import ScrollCard from "../common/ScrollCard";
@@ -89,6 +90,8 @@ export default function Act3_Chokepoints() {
       <HyperscalerChart />
       {/* Global SPOF Resilience Index & Live Benchmark */}
       <GlobalResilienceBenchmark />
+          {/* Sovereign Geopolitical Risk Explorer */}
+      <GeopoliticalRiskMatrix />
     </section>
   );
 }
