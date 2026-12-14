@@ -1,14 +1,14 @@
-// Act 2: Dissecting the garden-hose-sized glass lifeline
 import React from "react";
 import ScrollCard from "../common/ScrollCard";
 import MetricBadge from "../common/MetricBadge";
+import CableCrossSectionSVG from "../common/CableCrossSectionSVG";
 import { CABLE_LAYERS, CABLE_COMPARISON_METRICS } from "../../data/cableAnatomyData";
 
 export default function Act2_GardenHose() {
   return (
     <section data-act="2" className="relative z-10 max-w-6xl mx-auto px-4 py-24">
       {/* Act II Intro Header + Interactive Scale Comparison */}
-      <div className="max-w-2xl mr-auto mb-32 glass-panel p-8 rounded-2xl">
+      <div className="max-w-2xl mr-auto mb-16 glass-panel p-8 rounded-2xl">
         <span className="font-mono text-xs uppercase tracking-widest text-laser-cyan">
           Act II • 3D Mechanical Dissection
         </span>
@@ -51,6 +51,9 @@ export default function Act2_GardenHose() {
           </div>
         </div>
       </div>
+
+      {/* Interactive 2D CAD Blueprint & Micron Scale Comparison */}
+      <CableCrossSectionSVG />
 
       {/* Scroll Steps for All 8 Concentric Layers */}
       {CABLE_LAYERS.map((layer, idx) => (

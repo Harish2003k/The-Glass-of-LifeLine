@@ -1,8 +1,8 @@
-// Master Scrollytelling App - Ready for implementation
 import React, { useState } from "react";
 import { useScrollyEngine } from "./hooks/useScrollyEngine";
 import TelemetryNavbar from "./components/hud/TelemetryNavbar";
 import DepthRuler from "./components/hud/DepthRuler";
+import AutoPilotController from "./components/hud/AutoPilotController";
 import MasterStage from "./components/canvas/MasterStage";
 import HeroSection from "./components/acts/HeroSection";
 import Act1_TheCloudMyth from "./components/acts/Act1_TheCloudMyth";
@@ -23,13 +23,16 @@ export default function App() {
       {/* 2. Right-Hand Bathymetric Ocean Depth Gauge */}
       <DepthRuler telemetry={scrollState.telemetry} activeAct={scrollState.activeAct} />
 
-      {/* 3. Sticky Full-Screen 3D & Canvas Visual Stage */}
+      {/* 3. Judge's Floating Auto-Dive Presentation Mode */}
+      <AutoPilotController />
+
+      {/* 4. Sticky Full-Screen 3D & Canvas Visual Stage */}
       <MasterStage
         scrollState={scrollState}
         selectedSandboxRoute={selectedSandboxRoute}
       />
 
-      {/* 4. Scroll-Driven Narrative Acts */}
+      {/* 5. Scroll-Driven Narrative Acts */}
       <main className="relative z-10">
         <HeroSection />
         <Act1_TheCloudMyth />

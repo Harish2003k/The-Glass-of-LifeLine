@@ -1,7 +1,8 @@
-// Act 3: The geopolitical bottlenecks (Red Sea, Luzon Strait)
+import GlobalResilienceBenchmark from "../common/GlobalResilienceBenchmark";
 import React from "react";
 import ScrollCard from "../common/ScrollCard";
 import MetricBadge from "../common/MetricBadge";
+import HyperscalerChart from "../common/HyperscalerChart";
 import { GLOBAL_CHOKEPOINTS } from "../../data/chokepointsData";
 import { AlertTriangle, Anchor } from "lucide-react";
 
@@ -83,6 +84,11 @@ export default function Act3_Chokepoints() {
           </div>
         </ScrollCard>
       ))}
+
+      {/* Historical Evolution & Big Tech Ownership Takeover Chart */}
+      <HyperscalerChart />
+      {/* Global SPOF Resilience Index & Live Benchmark */}
+      <GlobalResilienceBenchmark />
     </section>
   );
 }

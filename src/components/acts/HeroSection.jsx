@@ -1,3 +1,4 @@
+import ExecutiveSummaryDossier from "../common/ExecutiveSummaryDossier";
 // Opening title screen & myth-buster hook
 import React from "react";
 import { ArrowDown, Globe, ShieldAlert, Zap } from "lucide-react";
@@ -91,6 +92,7 @@ export default function HeroSection() {
           </button>
         </div>
       </div>
+      <ExecutiveSummaryDossier />
     </section>
   );
 }

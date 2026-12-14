@@ -1,6 +1,7 @@
-// Act 4: Anchor drop simulation & Tonga/Red Sea outage charts
+import SubseaIntelligenceLab from "../common/SubseaIntelligenceLab";
 import React, { useState } from "react";
 import { HISTORICAL_OUTAGES } from "../../data/outageHistoryData";
+import FaultCausesAndRepair from "../common/FaultCausesAndRepair";
 import { Anchor, RefreshCw, WifiOff, AlertOctagon, Activity } from "lucide-react";
 
 export default function Act4_SeveredLine() {
@@ -10,7 +11,6 @@ export default function Act4_SeveredLine() {
   const activeOutage =
     HISTORICAL_OUTAGES.find((o) => o.id === selectedOutageId) || HISTORICAL_OUTAGES[0];
 
-  // SVG Chart dimensions
   const chartW = 680;
   const chartH = 240;
   const padX = 48;
@@ -18,7 +18,6 @@ export default function Act4_SeveredLine() {
 
   const points = activeOutage.timelineTelemetry;
 
-  // Build SVG polyline paths for Bandwidth (%) and Latency (ms)
   const bandwidthCoords = points.map((pt, i) => {
     const x = padX + (i / (points.length - 1)) * (chartW - padX * 2);
     const y = padY + ((100 - pt.bandwidthPct) / 100) * (chartH - padY * 2);
@@ -82,7 +81,7 @@ export default function Act4_SeveredLine() {
               </strong>
             </span>
             <span className="text-slate-400">
-               BGP REROUTE:{" "}
+              BGP REROUTE:{" "}
               <strong className={anchorDropped ? "text-amber-400" : "text-emerald-400"}>
                 {anchorDropped ? "+380ms LATENCY SPIKE" : "OPTIMAL (34ms)"}
               </strong>
@@ -189,7 +188,6 @@ export default function Act4_SeveredLine() {
               viewBox={`0 0 ${chartW} ${chartH}`}
               className="w-full h-auto overflow-visible select-none"
             >
-              {/* Horizontal Grid Lines */}
               {[0, 25, 50, 75, 100].map((pct) => {
                 const y = padY + ((100 - pct) / 100) * (chartH - padY * 2);
                 return (
@@ -214,10 +212,7 @@ export default function Act4_SeveredLine() {
                 );
               })}
 
-              {/* Bandwidth Line (Cyan) */}
               <path d={bwPath} fill="none" stroke="#00f2fe" strokeWidth="3" />
-
-              {/* Latency Spike Line (Crimson) */}
               <path
                 d={latPath}
                 fill="none"
@@ -226,7 +221,6 @@ export default function Act4_SeveredLine() {
                 strokeDasharray="5 3"
               />
 
-              {/* Data Nodes & Labels */}
               {bandwidthCoords.map((pt, idx) => (
                 <g key={idx}>
                   <circle cx={pt.x} cy={pt.y} r="4.5" fill="#00f2fe" />
@@ -249,7 +243,12 @@ export default function Act4_SeveredLine() {
             </svg>
           </div>
         </div>
+
+        {/* Empirical Fault Causes + Interactive 5-Step Cable Ship Repair Simulator */}
+        <FaultCausesAndRepair />
       </div>
+      {/* Subsea Intelligence & Tactile Splicing Lab */}
+      <SubseaIntelligenceLab />
     </section>
   );
 }

@@ -1,14 +1,15 @@
-// Act 1: Diving 20,000 feet below the cloud
+import PersonalFootprintWidget from "../common/PersonalFootprintWidget";
 import React from "react";
 import ScrollCard from "../common/ScrollCard";
 import MetricBadge from "../common/MetricBadge";
+import BandwidthDotMatrix from "../common/BandwidthDotMatrix";
 import { OCEAN_ZONES } from "../../data/oceanZonesData";
 
 export default function Act1_TheCloudMyth() {
   return (
     <section data-act="1" className="relative z-10 max-w-6xl mx-auto px-4 py-24">
       {/* Act Header */}
-      <div className="max-w-2xl mx-auto text-center mb-24 glass-panel p-8 rounded-2xl">
+      <div className="max-w-2xl mx-auto text-center mb-12 glass-panel p-8 rounded-2xl">
         <span className="font-mono text-xs uppercase tracking-widest text-laser-cyan">
           Act I • The Bathymetric Descent
         </span>
@@ -21,6 +22,9 @@ export default function Act1_TheCloudMyth() {
           850 atmospheres.
         </p>
       </div>
+
+      {/* Interactive 250-Dot Bandwidth Unit Visualization + Live Session Counter */}
+      <BandwidthDotMatrix />
 
       {/* Step Cards for each Ocean Zone */}
       {OCEAN_ZONES.map((zone, idx) => (
@@ -56,6 +60,7 @@ export default function Act1_TheCloudMyth() {
           </div>
         </ScrollCard>
       ))}
+      <PersonalFootprintWidget />
     </section>
   );
 }
