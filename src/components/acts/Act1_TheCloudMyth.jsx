@@ -1,3 +1,5 @@
+import AIClusterBandwidthShockwave from '../common/AIClusterBandwidthShockwave';
+import RegionalDependencyDetector from '../common/RegionalDependencyDetector';
 import React from 'react';
 import BandwidthDotMatrix from '../common/BandwidthDotMatrix';
 import HyperscalerChart from '../common/HyperscalerChart';
@@ -52,6 +54,12 @@ export default function Act1_TheCloudMyth() {
 
       {/* Hyperscaler Privatization Chart */}
       <HyperscalerChart />
+
+      {/* 2026 Frontier AI Bandwidth Shockwave Simulator */}
+      <AIClusterBandwidthShockwave />
+
+      {/* The Satellite Delusion Interactive Simulator */}
+      <RegionalDependencyDetector />
 
       {/* The Satellite Delusion Interactive Simulator */}
       <SatelliteParadoxCalculator />

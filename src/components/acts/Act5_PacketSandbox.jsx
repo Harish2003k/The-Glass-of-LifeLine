@@ -1,3 +1,5 @@
+import LiveNetworkBenchmark from '../common/LiveNetworkBenchmark';
+import StatisticalRegressionLab from '../common/StatisticalRegressionLab';
 import MasterAnalyticsReport from '../common/MasterAnalyticsReport';
 import EconomicShockwaveSimulator from "../common/EconomicShockwaveSimulator";
 import React, { useState, useEffect } from "react";
@@ -367,6 +369,10 @@ export default function Act5_PacketSandbox({ onRouteChange }) {
         </footer>
       </div>
           {/* Master Intelligence & Analytics Dashboard */}
+      <LiveNetworkBenchmark />
+
+      <StatisticalRegressionLab />
+
       <MasterAnalyticsReport />
     </section>
   );

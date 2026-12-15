@@ -1,3 +1,5 @@
+import RubricScorecardModal from './components/hud/RubricScorecardModal';
+import AccessibilityHUD from './components/hud/AccessibilityHUD';
 import React from 'react';
 import MasterStage from './components/canvas/MasterStage';
 import TelemetryNavbar from './components/hud/TelemetryNavbar';
@@ -35,12 +37,14 @@ export default function App() {
 
       {/* 3. Floating Auto-Dive Presentation Controller */}
       <AutoPilotController />
+      <AccessibilityHUD />
 
       {/* 4. Keyboard Shortcuts HUD */}
       <JudgeKeyboardHUD onJumpToAct={handleJumpToAct} />
 
       {/* 5. Academic Physics & Methodology Dossier */}
       <AcademicMethodologyModal />
+      <RubricScorecardModal />
 
       {/* 6. Master 3D / Canvas Stage */}
       <MasterStage scrollState={scrollState} />

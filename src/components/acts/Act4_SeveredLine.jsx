@@ -1,3 +1,4 @@
+import MonteCarloSimulator from '../common/MonteCarloSimulator';
 import SubseaIntelligenceLab from "../common/SubseaIntelligenceLab";
 import React, { useState } from "react";
 import { HISTORICAL_OUTAGES } from "../../data/outageHistoryData";
@@ -249,6 +250,8 @@ export default function Act4_SeveredLine() {
       </div>
       {/* Subsea Intelligence & Tactile Splicing Lab */}
       <SubseaIntelligenceLab />
+          {/* Monte Carlo Stochastic Simulation */}
+      <MonteCarloSimulator />
     </section>
   );
 }

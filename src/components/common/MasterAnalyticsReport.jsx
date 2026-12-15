@@ -1,3 +1,4 @@
+import AcademicCitationWidget from './AcademicCitationWidget';
 import React, { useState, useMemo } from 'react';
 import { 
   BarChart3, 
@@ -525,6 +526,8 @@ export default function MasterAnalyticsReport() {
         </div>
       )}
 
+        {/* Research Citation Exporter */}
+      <AcademicCitationWidget />
     </div>
   );
 }
