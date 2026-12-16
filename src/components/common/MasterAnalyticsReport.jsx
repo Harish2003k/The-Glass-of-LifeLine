@@ -83,7 +83,7 @@ export default function MasterAnalyticsReport() {
   const handleExportDossierMD = () => {
     const md = `# THE GLASS LIFELINE: EXECUTIVE BRIEFING DOSSIER
 Subsea Telecommunications Criticality Assessment & Global Vulnerability Briefing
-Author: Harish S M | Competition Edition (IEEE VIS / ASA Standards)
+Author: Harish Kumar Gupta | Competition Edition (IEEE VIS / ASA Standards)
 Date: ${new Date().toISOString().split('T')[0]}
 
 ## 1. STRATEGIC OVERVIEW
@@ -457,7 +457,7 @@ Date: ${new Date().toISOString().split('T')[0]}
                       ASA / IEEE VIS EDITION
                     </span>
                   </div>
-                  <p className="text-xs text-slate-400">Author: Harish S M &bull; Transoceanic Subsea Criticality &amp; Single Points of Failure Assessment</p>
+                  <p className="text-xs text-slate-400">Author: Harish Kumar Gupta &bull; Transoceanic Subsea Criticality &amp; Single Points of Failure Assessment</p>
                 </div>
               </div>
 

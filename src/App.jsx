@@ -1,3 +1,4 @@
+import ProjectNarrativeFlow from './components/hud/ProjectNarrativeFlow';
 import RubricScorecardModal from './components/hud/RubricScorecardModal';
 import AccessibilityHUD from './components/hud/AccessibilityHUD';
 import React from 'react';
@@ -73,6 +74,8 @@ export default function App() {
           <Act5_PacketSandbox />
         </div>
       </main>
-    </div>
+    
+      <ProjectNarrativeFlow />
+</div>
   );
 }

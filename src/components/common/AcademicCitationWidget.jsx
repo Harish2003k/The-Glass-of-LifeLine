@@ -7,7 +7,7 @@ export default function AcademicCitationWidget() {
   const citations = {
     apa: `S. M., H. (2026). The Glass Lifeline: Empirical Bathymetric and Optical Telemetry of Global Submarine Cable Infrastructure. Student Data Scrollytelling Showcase. https://the-glass-lifeline.vercel.app`,
     bibtex: `@online{glass_lifeline_2026,
-  author = {Harish S M},
+  author = {Harish Kumar Gupta},
   title = {The Glass Lifeline: The Fragile Wires at the Bottom of the Ocean Carrying 99.6% of Human Civilization},
   year = {2026},
   url = {https://the-glass-lifeline.vercel.app},
