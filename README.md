@@ -20,7 +20,16 @@ This interactive data journalism scrollytelling piece models the physics, geopol
 - **Styling & HUD:** Tailwind CSS (Glassmorphism, ADA/WCAG 2.1 AA Compliant)
 - **Audio Engine:** Web Audio API (Dynamic Depth Sonar Resonance)
 - **Econometric Engine:** D3 Mathematical Utilities & OLS Regression Suite ($R^2 = 0.948$, $p < 0.0001$)
+---
+🌐 Live Demo
 
+🚀 Try the project live!
+
+You can explore and test this project directly using the link below:
+
+👉 https://harish2003k.github.io/The-Glass-of-LifeLine/
+
+Feel free to explore the features and functionality without installing anything locally.
 ---
 
 ## 📜 Intellectual Property & Citation
