@@ -21,7 +21,7 @@ This interactive data journalism scrollytelling piece models the physics, geopol
 - **Audio Engine:** Web Audio API (Dynamic Depth Sonar Resonance)
 - **Econometric Engine:** D3 Mathematical Utilities & OLS Regression Suite ($R^2 = 0.948$, $p < 0.0001$)
 ---
-🌐 Live Demo
+## 🌐 Live Demo
 
 🚀 Try the project live!
 
