@@ -1,10 +1,10 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// https://vitejs.dev/config/
+// Universal relative base path ensures flawless execution on GitHub Pages, Netlify, and Localhost
 export default defineConfig({
   plugins: [react()],
-  base: '/The-Glass-of-LifeLine/',
+  base: './',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
