@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: './', // Ensures assets load correctly on GitHub Pages subpaths
+  base: process.env.GITHUB_PAGES === 'true' ? '/The-Glass-of-LifeLine/' : './',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
