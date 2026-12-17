@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
   <head>
+    <script>
+      // Fix GitHub Pages subfolder asset resolution if accessed without trailing slash
+      (function() {
+        var path = window.location.pathname;
+        if (path === '/The-Glass-of-LifeLine') {
+          window.location.replace('/The-Glass-of-LifeLine/' + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Glass Lifeline | How Subsea Cables Anchor 99.6% of Human Civilization</title>
